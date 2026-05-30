@@ -1,0 +1,117 @@
+
+body{background:linear-gradient(180deg,#12071f,#24113f);color:#fff;font-family:Segoe UI,sans-serif}
+.navbar,.footer{background:#0b0612!important}
+.titulo{color:#d9b45b}
+.card{background:#1f1333;border:1px solid #6f57a8;color:#fff;transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.hero{height:500px;object-fit:cover}
+.whatsapp{position:fixed;bottom:20px;right:20px;z-index:9999}
+.gold{
+    color:#d8b35d;
+}
+
+.card{
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(216,179,93,.4);
+}
+
+section{
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:none;
+    }
+}
+.gold{
+color:#d8b35d;
+}
+
+.card{
+border:1px solid #7d61b3;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px rgba(216,179,93,.4);
+}
+
+.btn-warning{
+font-weight:bold;
+}
+#galeriaTarot img{
+    height:600px;
+    object-fit:cover;
+}
+
+.carousel-caption{
+    background:rgba(0,0,0,.55);
+    border-radius:15px;
+    padding:15px;
+}
+body{
+    background:
+    radial-gradient(circle at top, #3b1d63 0%, #12071f 40%, #09040f 100%);
+    color:white;
+}
+.navbar{
+    backdrop-filter: blur(10px);
+    background: rgba(10,6,18,.9) !important;
+    box-shadow: 0 0 20px rgba(216,179,93,.2);
+}
+.card{
+    border:1px solid rgba(216,179,93,.3);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:
+    0 0 15px rgba(216,179,93,.3),
+    0 0 30px rgba(216,179,93,.2);
+}
+.btn-warning{
+    background:#d8b35d;
+    border:none;
+    font-weight:bold;
+}
+
+.btn-warning:hover{
+    transform:scale(1.05);
+    transition:.3s;
+}
+img{
+    transition:.5s;
+}
+
+img:hover{
+    transform:scale(1.03);
+}
+h1,h2,h3{
+    font-family:'Cinzel', serif;
+}
+section{
+    animation: aparecer .8s ease;
+}
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:none;
+    }
+}
